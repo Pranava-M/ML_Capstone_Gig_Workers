@@ -39,6 +39,17 @@ streamlit run app/app.py
 The trained models are already saved in `models/`, so the app starts without retraining. To retrain, run the
 notebooks in `notebooks/`.
 
+## Tests
+
+```bash
+cd Team6_ML_Capstone_Review2
+pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
+Each dashboard page is rendered headless with Streamlit's testing tools, which loads every dataset and saved model.
+CI runs this on every pull request.
+
 ## Repository structure
 
 ```text
